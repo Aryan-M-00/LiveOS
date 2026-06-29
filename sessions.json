@@ -1,0 +1,1018 @@
+[
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T13:51:41.683Z",
+    "endTime": "2026-05-21T13:51:43.738Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "New tab - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T13:51:43.752Z",
+    "endTime": "2026-05-21T13:51:47.773Z",
+    "duration": 4
+  },
+  {
+    "app": "Google Chrome",
+    "title": "YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T13:51:47.777Z",
+    "endTime": "2026-05-21T13:51:50.793Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(37) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T13:51:50.797Z",
+    "endTime": "2026-05-21T13:51:51.807Z",
+    "duration": 1
+  },
+  {
+    "app": "Notepad.exe",
+    "title": "*input.txt - Notepad",
+    "category": "Other",
+    "startTime": "2026-05-21T13:51:51.812Z",
+    "endTime": "2026-05-21T13:51:53.826Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(37) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T13:51:53.831Z",
+    "endTime": "2026-05-21T13:51:54.834Z",
+    "duration": 1
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "",
+    "category": "Other",
+    "startTime": "2026-05-21T13:51:54.839Z",
+    "endTime": "2026-05-21T13:51:55.850Z",
+    "duration": 1
+  },
+  {
+    "app": "Electron",
+    "title": "presence-ai",
+    "category": "Other",
+    "startTime": "2026-05-21T14:20:02.995Z",
+    "endTime": "2026-05-21T14:20:11.006Z",
+    "duration": 8
+  },
+  {
+    "app": "Microsoft Edge",
+    "title": "relativity.pdf - Personal - Microsoft​ Edge",
+    "category": "Other",
+    "startTime": "2026-05-21T14:20:11.016Z",
+    "endTime": "2026-05-21T14:20:12.006Z",
+    "duration": 0
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T14:22:40.529Z",
+    "endTime": "2026-05-21T14:22:47.555Z",
+    "duration": 7
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:22:47.563Z",
+    "endTime": "2026-05-21T14:22:48.560Z",
+    "duration": 0
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T14:22:48.566Z",
+    "endTime": "2026-05-21T14:22:51.589Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:22:51.591Z",
+    "endTime": "2026-05-21T14:22:53.602Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "New tab - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:22:53.605Z",
+    "endTime": "2026-05-21T14:22:55.607Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T14:22:55.608Z",
+    "endTime": "2026-05-21T14:22:58.630Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(37) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T14:22:58.631Z",
+    "endTime": "2026-05-21T14:23:00.655Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:23:00.658Z",
+    "endTime": "2026-05-21T14:23:01.668Z",
+    "duration": 1
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T14:23:01.671Z",
+    "endTime": "2026-05-21T14:23:02.679Z",
+    "duration": 1
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "main.js - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-05-21T14:23:02.681Z",
+    "endTime": "2026-05-21T14:23:08.719Z",
+    "duration": 6
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T14:23:08.722Z",
+    "endTime": "2026-05-21T14:23:44.054Z",
+    "duration": 35
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T14:37:46.975Z",
+    "endTime": "2026-05-21T14:37:49.949Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:37:49.952Z",
+    "endTime": "2026-05-21T14:37:52.971Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "New tab - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:37:52.973Z",
+    "endTime": "2026-05-21T14:37:53.989Z",
+    "duration": 1
+  },
+  {
+    "app": "Google Chrome",
+    "title": "YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T14:37:53.991Z",
+    "endTime": "2026-05-21T14:37:57.021Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(37) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T14:37:57.024Z",
+    "endTime": "2026-05-21T14:37:58.033Z",
+    "duration": 1
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:37:58.038Z",
+    "endTime": "2026-05-21T14:38:01.056Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T14:38:01.057Z",
+    "endTime": "2026-05-21T14:38:03.071Z",
+    "duration": 2
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "liveos - File Explorer",
+    "category": "Other",
+    "startTime": "2026-05-21T14:38:03.072Z",
+    "endTime": "2026-05-21T14:38:06.096Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T14:38:06.099Z",
+    "endTime": "2026-05-21T14:38:07.103Z",
+    "duration": 1
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "vite.config.ts - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-05-21T14:38:07.105Z",
+    "endTime": "2026-05-21T14:38:34.372Z",
+    "duration": 27
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T14:38:34.376Z",
+    "endTime": "2026-05-21T14:38:39.437Z",
+    "duration": 5
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:38:39.442Z",
+    "endTime": "2026-05-21T14:38:50.546Z",
+    "duration": 11
+  },
+  {
+    "app": "Google Chrome",
+    "title": "liveOS Analysis Ideas - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:38:50.548Z",
+    "endTime": "2026-05-21T14:38:51.552Z",
+    "duration": 1
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T14:38:51.554Z",
+    "endTime": "2026-05-21T14:39:32.965Z",
+    "duration": 41
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:06.161Z",
+    "endTime": "2026-05-21T15:10:09.145Z",
+    "duration": 2
+  },
+  {
+    "app": "Microsoft Edge",
+    "title": "relativity.pdf - Personal - Microsoft​ Edge",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:09.149Z",
+    "endTime": "2026-05-21T15:10:11.213Z",
+    "duration": 2
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:11.218Z",
+    "endTime": "2026-05-21T15:10:13.232Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:13.234Z",
+    "endTime": "2026-05-21T15:10:15.256Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "New tab - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:15.258Z",
+    "endTime": "2026-05-21T15:10:17.279Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "your - Google Search - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:17.281Z",
+    "endTime": "2026-05-21T15:10:18.293Z",
+    "duration": 1
+  },
+  {
+    "app": "Google Chrome",
+    "title": "New tab - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:18.294Z",
+    "endTime": "2026-05-21T15:10:19.308Z",
+    "duration": 1
+  },
+  {
+    "app": "Google Chrome",
+    "title": "YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T15:10:19.310Z",
+    "endTime": "2026-05-21T15:10:22.331Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(37) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T15:10:22.334Z",
+    "endTime": "2026-05-21T15:10:24.343Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "your - Google Search - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:24.344Z",
+    "endTime": "2026-05-21T15:10:25.353Z",
+    "duration": 1
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:25.354Z",
+    "endTime": "2026-05-21T15:10:29.404Z",
+    "duration": 4
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "App.tsx - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-05-21T15:10:29.407Z",
+    "endTime": "2026-05-21T15:10:48.560Z",
+    "duration": 19
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:48.564Z",
+    "endTime": "2026-05-21T15:10:52.612Z",
+    "duration": 4
+  },
+  {
+    "app": "Google Chrome",
+    "title": "your - Google Search - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:52.613Z",
+    "endTime": "2026-05-21T15:10:54.623Z",
+    "duration": 2
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:54.626Z",
+    "endTime": "2026-05-21T15:10:56.627Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "your - Google Search - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:56.628Z",
+    "endTime": "2026-05-21T15:10:59.654Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "New tab - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:10:59.657Z",
+    "endTime": "2026-05-21T15:11:00.667Z",
+    "duration": 1
+  },
+  {
+    "app": "Google Chrome",
+    "title": "YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T15:11:00.669Z",
+    "endTime": "2026-05-21T15:11:02.681Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(37) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-21T15:11:02.683Z",
+    "endTime": "2026-05-21T15:11:07.723Z",
+    "duration": 5
+  },
+  {
+    "app": "Google Chrome",
+    "title": "your - Google Search - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-21T15:11:07.726Z",
+    "endTime": "2026-05-21T15:11:08.725Z",
+    "duration": 0
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-21T15:11:08.727Z",
+    "endTime": "2026-05-21T15:11:11.762Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T17:43:37.178Z",
+    "endTime": "2026-05-22T17:43:38.988Z",
+    "duration": 1
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T17:43:39.014Z",
+    "endTime": "2026-05-22T17:43:41.003Z",
+    "duration": 1
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T17:43:41.008Z",
+    "endTime": "2026-05-22T17:43:44.031Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "New tab - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T17:43:44.041Z",
+    "endTime": "2026-05-22T17:43:46.052Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-22T17:43:46.065Z",
+    "endTime": "2026-05-22T17:43:49.074Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(38) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-22T17:43:49.084Z",
+    "endTime": "2026-05-22T17:43:51.086Z",
+    "duration": 2
+  },
+  {
+    "app": "Spotify",
+    "title": "The Solids - Hey Beautiful - From \"How I Met Your Mother\"/Theme",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T17:43:51.093Z",
+    "endTime": "2026-05-22T17:43:59.192Z",
+    "duration": 8
+  },
+  {
+    "app": "Spotify",
+    "title": "Wheatus - Teenage Dirtbag",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T17:43:59.199Z",
+    "endTime": "2026-05-22T17:44:03.227Z",
+    "duration": 4
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(38) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-22T17:44:03.233Z",
+    "endTime": "2026-05-22T17:44:06.246Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T17:44:06.256Z",
+    "endTime": "2026-05-22T17:44:16.334Z",
+    "duration": 10
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "saveEvent.js - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-05-22T17:44:16.345Z",
+    "endTime": "2026-05-22T17:44:19.346Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:06:23.133Z",
+    "endTime": "2026-05-22T18:06:25.946Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:06:25.955Z",
+    "endTime": "2026-05-22T18:06:27.948Z",
+    "duration": 1
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:06:27.952Z",
+    "endTime": "2026-05-22T18:06:29.960Z",
+    "duration": 2
+  },
+  {
+    "app": "Spotify",
+    "title": "Spotify Premium",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T18:06:29.967Z",
+    "endTime": "2026-05-22T18:06:48.099Z",
+    "duration": 18
+  },
+  {
+    "app": "Spotify",
+    "title": "The Solids - Hey Beautiful - From \"How I Met Your Mother\"/Theme",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T18:06:48.104Z",
+    "endTime": "2026-05-22T18:06:51.127Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:13:21.143Z",
+    "endTime": "2026-05-22T18:13:25.012Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "Computer Engineering Semester 6 Question Papers | Pune University (SPPU) - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:13:25.028Z",
+    "endTime": "2026-05-22T18:13:28.029Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:13:28.033Z",
+    "endTime": "2026-05-22T18:13:31.061Z",
+    "duration": 3
+  },
+  {
+    "app": "Spotify",
+    "title": "Fountains Of Wayne - Sink to the Bottom",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T18:13:31.065Z",
+    "endTime": "2026-05-22T18:13:44.205Z",
+    "duration": 13
+  },
+  {
+    "app": "Spotify",
+    "title": "Wheatus - Teenage Dirtbag",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T18:13:44.208Z",
+    "endTime": "2026-05-22T18:13:49.249Z",
+    "duration": 5
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:13:49.252Z",
+    "endTime": "2026-05-22T18:14:04.380Z",
+    "duration": 15
+  },
+  {
+    "app": "Google Chrome",
+    "title": "Computer Engineering Semester 6 Question Papers | Pune University (SPPU) - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:14:04.387Z",
+    "endTime": "2026-05-22T18:14:06.409Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:14:06.417Z",
+    "endTime": "2026-05-22T18:14:12.455Z",
+    "duration": 6
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:14:12.459Z",
+    "endTime": "2026-05-22T18:14:15.476Z",
+    "duration": 3
+  },
+  {
+    "app": "Spotify",
+    "title": "Wheatus - Teenage Dirtbag",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T18:14:15.481Z",
+    "endTime": "2026-05-22T18:14:21.547Z",
+    "duration": 6
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:14:33.227Z",
+    "endTime": "2026-05-22T18:14:42.079Z",
+    "duration": 8
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:14:42.095Z",
+    "endTime": "2026-05-22T18:14:43.078Z",
+    "duration": 0
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:14:43.083Z",
+    "endTime": "2026-05-22T18:14:45.089Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:14:45.094Z",
+    "endTime": "2026-05-22T18:14:49.133Z",
+    "duration": 4
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "App.tsx - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-05-22T18:14:49.138Z",
+    "endTime": "2026-05-22T18:15:37.495Z",
+    "duration": 48
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:15:37.500Z",
+    "endTime": "2026-05-22T18:15:46.557Z",
+    "duration": 9
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "App.tsx - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-05-22T18:15:46.563Z",
+    "endTime": "2026-05-22T18:15:49.609Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:15:49.616Z",
+    "endTime": "2026-05-22T18:15:56.675Z",
+    "duration": 7
+  },
+  {
+    "app": "Google Chrome",
+    "title": "New tab - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:15:56.680Z",
+    "endTime": "2026-05-22T18:15:58.686Z",
+    "duration": 2
+  },
+  {
+    "app": "Google Chrome",
+    "title": "YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-22T18:15:58.691Z",
+    "endTime": "2026-05-22T18:16:01.715Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "(38) YouTube - Google Chrome",
+    "category": "Education",
+    "startTime": "2026-05-22T18:16:01.721Z",
+    "endTime": "2026-05-22T18:16:06.779Z",
+    "duration": 5
+  },
+  {
+    "app": "Google Chrome",
+    "title": "Computer Engineering Semester 6 Question Papers | Pune University (SPPU) - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:16:06.786Z",
+    "endTime": "2026-05-22T18:16:08.806Z",
+    "duration": 2
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:16:08.812Z",
+    "endTime": "2026-05-22T18:16:12.866Z",
+    "duration": 4
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "App.tsx - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-05-22T18:16:12.870Z",
+    "endTime": "2026-05-22T18:16:20.904Z",
+    "duration": 8
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:20:04.822Z",
+    "endTime": "2026-05-22T18:20:07.670Z",
+    "duration": 2
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "App.tsx - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-05-22T18:20:07.677Z",
+    "endTime": "2026-05-22T18:20:10.711Z",
+    "duration": 3
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:20:10.716Z",
+    "endTime": "2026-05-22T18:20:13.755Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:20:13.760Z",
+    "endTime": "2026-05-22T18:20:15.770Z",
+    "duration": 2
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:20:15.774Z",
+    "endTime": "2026-05-22T18:20:18.804Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Memory Update - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-05-22T18:20:18.809Z",
+    "endTime": "2026-05-22T18:20:21.847Z",
+    "duration": 3
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "Snap Assist",
+    "category": "Other",
+    "startTime": "2026-05-22T18:20:21.851Z",
+    "endTime": "2026-05-22T18:20:22.849Z",
+    "duration": 0
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-05-22T18:22:46.922Z",
+    "endTime": "2026-05-22T18:22:50.813Z",
+    "duration": 3
+  },
+  {
+    "app": "Spotify",
+    "title": "Green Day - When I Come Around",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T18:22:50.822Z",
+    "endTime": "2026-05-22T18:22:59.870Z",
+    "duration": 9
+  },
+  {
+    "app": "Spotify",
+    "title": "Spotify Premium",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T18:22:59.874Z",
+    "endTime": "2026-05-22T18:23:00.873Z",
+    "duration": 0
+  },
+  {
+    "app": "Spotify",
+    "title": "The Shins - New Slang",
+    "category": "Entertainment",
+    "startTime": "2026-05-22T18:23:00.877Z",
+    "endTime": "2026-05-22T18:23:25.122Z",
+    "duration": 24
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "",
+    "category": "Other",
+    "startTime": "2026-05-22T18:23:25.131Z",
+    "endTime": "2026-05-22T18:23:26.132Z",
+    "duration": 1
+  },
+  {
+    "app": "Electron",
+    "title": "presence-ai",
+    "category": "Other",
+    "startTime": "2026-06-25T06:22:26.457Z",
+    "endTime": "2026-06-25T06:22:27.482Z",
+    "duration": 1
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-06-25T06:22:27.488Z",
+    "endTime": "2026-06-25T06:22:41.616Z",
+    "duration": 14
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "",
+    "category": "Other",
+    "startTime": "2026-06-25T06:22:41.624Z",
+    "endTime": "2026-06-25T06:22:42.626Z",
+    "duration": 1
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "presence-ai - File Explorer",
+    "category": "Other",
+    "startTime": "2026-06-25T06:22:42.631Z",
+    "endTime": "2026-06-25T06:22:46.660Z",
+    "duration": 4
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-06-25T06:22:46.665Z",
+    "endTime": "2026-06-25T06:22:51.700Z",
+    "duration": 5
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "presence-ai - File Explorer",
+    "category": "Other",
+    "startTime": "2026-06-25T06:22:51.704Z",
+    "endTime": "2026-06-25T06:22:53.720Z",
+    "duration": 2
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "node_modules - File Explorer",
+    "category": "Other",
+    "startTime": "2026-06-25T06:22:53.724Z",
+    "endTime": "2026-06-25T06:22:55.744Z",
+    "duration": 2
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-06-25T06:23:18.254Z",
+    "endTime": "2026-06-25T06:23:36.309Z",
+    "duration": 18
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Project Continuation - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-06-25T06:23:36.330Z",
+    "endTime": "2026-06-25T06:23:41.393Z",
+    "duration": 5
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-06-25T09:30:57.331Z",
+    "endTime": "2026-06-25T09:31:03.370Z",
+    "duration": 6
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Project Continuation - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-06-25T09:31:03.383Z",
+    "endTime": "2026-06-25T09:31:09.430Z",
+    "duration": 6
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "database.js - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-06-25T09:31:09.434Z",
+    "endTime": "2026-06-25T09:31:44.703Z",
+    "duration": 35
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Project Continuation - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-06-25T09:31:44.707Z",
+    "endTime": "2026-06-25T09:31:53.783Z",
+    "duration": 9
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "database.js - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-06-25T09:31:53.792Z",
+    "endTime": "2026-06-25T09:31:56.790Z",
+    "duration": 2
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-06-25T09:48:40.389Z",
+    "endTime": "2026-06-25T09:48:42.361Z",
+    "duration": 1
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Project Continuation - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-06-25T09:48:42.365Z",
+    "endTime": "2026-06-25T09:48:43.368Z",
+    "duration": 1
+  },
+  {
+    "app": "Electron",
+    "title": "frontend",
+    "category": "Other",
+    "startTime": "2026-06-25T09:48:43.370Z",
+    "endTime": "2026-06-25T09:48:46.403Z",
+    "duration": 3
+  },
+  {
+    "app": "Google Chrome",
+    "title": "LiveOS Project Continuation - Google Chrome",
+    "category": "Other",
+    "startTime": "2026-06-25T09:48:46.408Z",
+    "endTime": "2026-06-25T09:49:22.748Z",
+    "duration": 36
+  },
+  {
+    "app": "Visual Studio Code",
+    "title": "main.js - presence-ai - Visual Studio Code",
+    "category": "Development",
+    "startTime": "2026-06-25T09:49:22.753Z",
+    "endTime": "2026-06-25T09:49:23.754Z",
+    "duration": 1
+  },
+  {
+    "app": "Windows Explorer",
+    "title": "",
+    "category": "Other",
+    "startTime": "2026-06-25T09:49:23.757Z",
+    "endTime": "2026-06-25T09:49:24.755Z",
+    "duration": 0
+  }
+]

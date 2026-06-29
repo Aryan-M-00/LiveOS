@@ -1,0 +1,68 @@
+[
+  {
+    "timestamp": 1779471819008,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Google Chrome",
+    "window_title": "LiveOS Memory Update - Google Chrome"
+  },
+  {
+    "timestamp": 1779471821006,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Electron",
+    "window_title": "frontend"
+  },
+  {
+    "timestamp": 1779471824036,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Google Chrome",
+    "window_title": "New tab - Google Chrome"
+  },
+  {
+    "timestamp": 1779471826060,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Google Chrome",
+    "window_title": "YouTube - Google Chrome"
+  },
+  {
+    "timestamp": 1779471829080,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Google Chrome",
+    "window_title": "(38) YouTube - Google Chrome"
+  },
+  {
+    "timestamp": 1779471831091,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Spotify",
+    "window_title": "The Solids - Hey Beautiful - From \"How I Met Your Mother\"/Theme"
+  },
+  {
+    "timestamp": 1779471839197,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Spotify",
+    "window_title": "Wheatus - Teenage Dirtbag"
+  },
+  {
+    "timestamp": 1779471843231,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Google Chrome",
+    "window_title": "(38) YouTube - Google Chrome"
+  },
+  {
+    "timestamp": 1779471846252,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Electron",
+    "window_title": "frontend"
+  },
+  {
+    "timestamp": 1779471856340,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Visual Studio Code",
+    "window_title": "saveEvent.js - presence-ai - Visual Studio Code"
+  },
+  {
+    "timestamp": 1779471859349,
+    "event_type": "WINDOW_CHANGE",
+    "app_name": "Electron",
+    "window_title": "frontend"
+  }
+]

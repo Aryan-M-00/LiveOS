@@ -1,3 +1,5 @@
+const { getBrowserContext } = require("./browser/browserBridge");
+const { classifyActivity } = require("./ai/categorizer");
 const { app, BrowserWindow, ipcMain } = require("electron");
 const activeWin = require("active-win");
 const path = require("path");
@@ -88,20 +90,35 @@ function categorize(appName, title) {
 function delay(ms) {
     return new Promise(resolve => setTimeout(resolve, ms));
 }
+function getCurrentTitle(activeWindow) {
+    const browserContext = getBrowserContext();
 
+    if (
+        (
+            activeWindow.owner.name === "Google Chrome" ||
+            activeWindow.owner.name === "Brave Browser" ||
+            activeWindow.owner.name === "Microsoft Edge"
+        ) &&
+        browserContext
+    ) {
+        return `${browserContext.domain} - ${browserContext.title}`;
+    }
+
+    return activeWindow.title;
+}
 async function trackActivity() {
 
     while (true) {
 
         const activeWindow = await activeWin();
-
+        const browserContext = getBrowserContext();
         if (!activeWindow) {
             await delay(1000);
             continue;
         }
 
         const appName = activeWindow.owner.name;
-        const title = activeWindow.title;
+        const title = getCurrentTitle(activeWindow);
 
         // Update frontend
         if (win && !win.isDestroyed()) {
@@ -125,7 +142,6 @@ async function trackActivity() {
 
         // First session
         if (!currentSession) {
-
             currentSession = {
                 app: appName,
                 title: title,
@@ -142,6 +158,7 @@ async function trackActivity() {
             currentSession.title !== title;
 
         if (changed) {
+
 console.log(
     `[${new Date().toLocaleTimeString()}] ${appName} | ${title}`
 );
@@ -154,7 +171,7 @@ console.log(
             );
 
             console.log("Saving:", currentSession);
-
+console.log("Saving session:", currentSession.title);
             saveSession(currentSession);
 
             currentSession = {
@@ -169,9 +186,10 @@ console.log(
     }
 }
 
-app.whenReady().then(() => {
+app.whenReady().then(async () => {
 
-    createWindow();
+
+
 
     ipcMain.handle("get-sessions", async () => {
         return await getSessions();
@@ -207,7 +225,14 @@ app.whenReady().then(() => {
     ipcMain.handle("save-energy-preferences", (_, preferences) =>
         saveEnergyPreferences(preferences)
     );
-
+        createWindow();
+    ////////////////
+    //////
+    const result = await classifyActivity(
+    "Visual Studio Code",
+    "main.js - presence-ai"
+);
+    console.log(result);
     trackActivity();
 });
 

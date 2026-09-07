@@ -81,5 +81,23 @@ db.serialize(() => {
             notes TEXT
         )
     `);
+    db.run(`
+    CREATE TABLE IF NOT EXISTS activity_categories (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+
+        identifier TEXT NOT NULL,
+        title TEXT NOT NULL,
+        category TEXT NOT NULL,
+
+        createdAt TEXT DEFAULT CURRENT_TIMESTAMP,
+        lastUsed TEXT DEFAULT CURRENT_TIMESTAMP,
+
+        UNIQUE(identifier, title)
+    )
+`);
+db.run(`
+    CREATE INDEX IF NOT EXISTS idx_activity_identifier
+    ON activity_categories(identifier)
+`);
 
 });

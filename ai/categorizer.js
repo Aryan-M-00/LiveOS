@@ -53,7 +53,9 @@ ${title}
 
     console.log(data.message.content);
 
-    return JSON.parse(data.message.content);
+    const result = JSON.parse(data.message.content);
+
+return result.category;
 }
 
 module.exports = {

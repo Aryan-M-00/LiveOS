@@ -3,7 +3,10 @@ const { classifyActivity } = require("./ai/categorizer");
 const { app, BrowserWindow, ipcMain } = require("electron");
 const activeWin = require("active-win");
 const path = require("path");
-
+const {
+    enqueueSession,
+    retryUnmatchedSessions
+} = require("./ai/taskMatcher");
 const {
     saveSession,
     getSessions
@@ -171,8 +174,18 @@ console.log(
             );
 
             console.log("Saving:", currentSession);
-console.log("Saving session:", currentSession.title);
-            saveSession(currentSession);
+            console.log("Saving session:", currentSession.title);
+            try {
+            const saved = await saveSession(currentSession);
+
+            enqueueSession({
+            ...currentSession,
+            id: saved.id
+            }); 
+
+            } catch (err) {
+            console.error("Task matching failed:", err);
+            }
 
             currentSession = {
                 app: appName,
@@ -196,7 +209,13 @@ app.whenReady().then(async () => {
     });
 
     ipcMain.handle("get-tasks", () => getTasks());
-    ipcMain.handle("create-task", (_, task) => createTask(task));
+    ipcMain.handle("create-task", async (_, task) => {
+    const createdTask = await createTask(task);
+
+    await retryUnmatchedSessions();
+
+    return createdTask;
+});
     ipcMain.handle("update-task", (_, id, task) => updateTask(id, task));
     ipcMain.handle("delete-task", (_, id) => deleteTask(id));
 
@@ -226,14 +245,12 @@ app.whenReady().then(async () => {
         saveEnergyPreferences(preferences)
     );
         createWindow();
+        trackActivity();
     ////////////////
     //////
-    const result = await classifyActivity(
-    "Visual Studio Code",
-    "main.js - presence-ai"
-);
-    console.log(result);
-    trackActivity();
+    // Run once shortly after startup
+
+    
 });
 
 app.on("window-all-closed", () => {

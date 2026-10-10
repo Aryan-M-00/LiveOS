@@ -1,16 +1,33 @@
-const { getCategory } = require("./ai/categoryService");
+const builder = require("./ai/taskSessionBuilder");
 
-async function test() {
-    try {
-        const category = await getCategory(
-            "youtube.com",
-            "Quantum Computing Lecture XYZ 987654321"
-        );
-
-        console.log("Category:", category);
-    } catch (err) {
-        console.error(err);
+const activities = [
+    {
+        app: "ChatGPT",
+        title: "What is gradient descent",
+        category: "Education",
+        duration: 300
+    },
+    {
+        app: "YouTube",
+        title: "CS229 Lecture 3",
+        category: "Education",
+        duration: 1200
+    },
+    {
+        app: "YouTube",
+        title: "Good Riddance Green Day",
+        category: "Entertainment",
+        duration: 240
+    },
+    {
+        app: "YouTube",
+        title: "CS229 Lecture 4",
+        category: "Education",
+        duration: 1500
     }
-}
+];
 
-test();
+(async () => {
+    const sessions = await builder.buildSessions(activities);
+    console.log(JSON.stringify(sessions, null, 2));
+})();

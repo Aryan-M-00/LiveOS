@@ -34,7 +34,17 @@ db.serialize(() => {
 
         )
     `);
-
+db.run(`
+    ALTER TABLE sessions
+    ADD COLUMN task_id INTEGER
+`, (err) => {
+    if (
+        err &&
+        !err.message.includes("duplicate column name")
+    ) {
+        console.error("task_id migration failed:", err.message);
+    }
+});
     db.run(`
         CREATE TABLE IF NOT EXISTS tasks (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
